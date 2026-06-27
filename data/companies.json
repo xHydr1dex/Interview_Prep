@@ -1,0 +1,149 @@
+[
+  {
+    "name": "Google",
+    "aliases": ["google", "google llc", "google inc", "alphabet"],
+    "type": "Product",
+    "difficulty": "Very High",
+    "rounds": [
+      "Online Assessment (Coding)",
+      "Technical Interview 1 (DSA)",
+      "Technical Interview 2 (DSA)",
+      "Technical Interview 3 (System Design)",
+      "Hiring Manager Round",
+      "HR Round"
+    ],
+    "hiringFocus": ["DSA", "System Design", "Algorithms", "Problem Solving"],
+    "avgPackage": "₹20–50 LPA"
+  },
+  {
+    "name": "Microsoft",
+    "aliases": ["microsoft", "msft", "ms"],
+    "type": "Product",
+    "difficulty": "High",
+    "rounds": [
+      "Online Assessment (Coding)",
+      "Technical Interview 1 (DSA)",
+      "Technical Interview 2 (DSA + Design)",
+      "Hiring Manager Round",
+      "HR Round"
+    ],
+    "hiringFocus": ["DSA", "OOP", "System Design", "Problem Solving"],
+    "avgPackage": "₹15–40 LPA"
+  },
+  {
+    "name": "Amazon",
+    "aliases": ["amazon", "aws", "amazon web services"],
+    "type": "Product",
+    "difficulty": "High",
+    "rounds": [
+      "Online Assessment (Coding + Workstyle)",
+      "Technical Phone Screen",
+      "Technical Interview 1 (DSA + LP)",
+      "Technical Interview 2 (System Design + LP)",
+      "Bar Raiser Round",
+      "HR Round"
+    ],
+    "hiringFocus": ["DSA", "Leadership Principles", "System Design", "Ownership"],
+    "avgPackage": "₹15–45 LPA"
+  },
+  {
+    "name": "NVIDIA",
+    "aliases": ["nvidia", "nvidia corporation"],
+    "type": "Product",
+    "difficulty": "Very High",
+    "rounds": [
+      "Online Assessment",
+      "Technical Interview 1 (C++/CUDA)",
+      "Technical Interview 2 (Algorithms)",
+      "Technical Interview 3 (Domain Specific)",
+      "Hiring Manager Round",
+      "HR Round"
+    ],
+    "hiringFocus": ["C++", "GPU Architecture", "Parallel Computing", "DSA"],
+    "avgPackage": "₹25–60 LPA"
+  },
+  {
+    "name": "TCS",
+    "aliases": ["tcs", "tata consultancy services", "tata"],
+    "type": "Service",
+    "difficulty": "Low",
+    "rounds": [
+      "TCS NQT (National Qualifier Test)",
+      "Technical Interview",
+      "Managerial Round",
+      "HR Round"
+    ],
+    "hiringFocus": ["Aptitude", "Basic DSA", "OOP", "DBMS"],
+    "avgPackage": "₹3.5–7 LPA"
+  },
+  {
+    "name": "Infosys",
+    "aliases": ["infosys", "infy"],
+    "type": "Service",
+    "difficulty": "Low",
+    "rounds": [
+      "HackWithInfy / Online Test",
+      "Technical Interview",
+      "HR Round"
+    ],
+    "hiringFocus": ["Aptitude", "Basic Coding", "Communication", "DBMS"],
+    "avgPackage": "₹3.5–6.5 LPA"
+  },
+  {
+    "name": "Accenture",
+    "aliases": ["accenture", "acn"],
+    "type": "Consulting",
+    "difficulty": "Medium",
+    "rounds": [
+      "Online Assessment (Aptitude + Coding)",
+      "Communication Assessment",
+      "Technical Interview",
+      "HR Round"
+    ],
+    "hiringFocus": ["Aptitude", "SQL", "Communication", "Problem Solving"],
+    "avgPackage": "₹4.5–9 LPA"
+  },
+  {
+    "name": "Deloitte",
+    "aliases": ["deloitte", "deloitte consulting"],
+    "type": "Consulting",
+    "difficulty": "Medium",
+    "rounds": [
+      "Online Aptitude Test",
+      "Group Discussion",
+      "Technical Interview",
+      "HR Round"
+    ],
+    "hiringFocus": ["Analytical Thinking", "SQL", "OOP", "Case Studies"],
+    "avgPackage": "₹6–12 LPA"
+  },
+  {
+    "name": "Razorpay",
+    "aliases": ["razorpay"],
+    "type": "FinTech",
+    "difficulty": "High",
+    "rounds": [
+      "Online Assessment (Coding)",
+      "Technical Interview 1 (DSA)",
+      "Technical Interview 2 (System Design)",
+      "Culture Fit Round",
+      "HR Round"
+    ],
+    "hiringFocus": ["DSA", "System Design", "Payments Domain", "Problem Solving"],
+    "avgPackage": "₹12–30 LPA"
+  },
+  {
+    "name": "L&T Technology Services",
+    "aliases": ["l&t", "l&t technology", "larsen toubro", "ltts", "l and t"],
+    "type": "Core",
+    "difficulty": "Medium",
+    "rounds": [
+      "Written Test (Technical + Aptitude)",
+      "Technical Interview 1 (Core Subjects)",
+      "Technical Interview 2 (Domain)",
+      "HR Round"
+    ],
+    "hiringFocus": ["C/C++", "OS", "Computer Networks", "Embedded Systems"],
+    "avgPackage": "₹4–10 LPA"
+  }
+]

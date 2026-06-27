@@ -1,0 +1,9 @@
+{
+  "name": "interview-prep-roadmap",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interview Preparation Roadmap Generator — HTML, CSS, Vanilla JS",
+  "scripts": {
+    "build": "node build-config.js"
+  }
+}

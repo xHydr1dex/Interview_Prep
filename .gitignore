@@ -1,0 +1,22 @@
+# Secrets / local runtime config (keys live here — never commit)
+config.js
+
+# Dependencies
+node_modules/
+
+# Vercel
+.vercel
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Stray screenshots / images
+PHOTO-*.jpg
+*.jpeg

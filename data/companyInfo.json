@@ -1,0 +1,342 @@
+{
+  "Google": {
+    "about": "Google LLC is a global technology leader specializing in internet services, cloud computing, AI, and consumer electronics. Known for its search engine dominance and culture of innovation, Google sets one of the highest technical bars in the industry.",
+    "founded": "1998",
+    "headquarters": "Mountain View, California, USA",
+    "products": ["Google Search", "Android", "Google Cloud (GCP)", "YouTube", "Google Maps", "Gmail", "ChromeOS", "DeepMind"],
+    "hiringFocus": "Google looks for exceptional algorithmic thinking, clean and efficient code, strong system design skills, and a passion for building products that scale to billions of users.",
+    "interviewStyle": "Whiteboard-style coding problems followed by behavioral questions. Senior roles include system design rounds. Expect problems similar to LeetCode Medium–Hard.",
+    "tips": {
+      "coding": [
+        "Practice LeetCode Medium and Hard problems daily",
+        "Always explain your thought process before coding",
+        "Discuss time and space complexity for every solution",
+        "Start with a brute-force approach then optimize"
+      ],
+      "behavioral": [
+        "Use the STAR format (Situation, Task, Action, Result)",
+        "Emphasize impact, scale, and data-driven decisions",
+        "Show examples of ownership and initiative",
+        "Prepare 5–6 strong stories from past projects"
+      ],
+      "system_design": [
+        "Study distributed systems: CAP theorem, consistency models",
+        "Practice designing YouTube, Twitter, WhatsApp, URL shortener",
+        "Know trade-offs: SQL vs NoSQL, monolith vs microservices",
+        "Always start by clarifying requirements and estimating scale"
+      ],
+      "hr": [
+        "Research Google's mission: 'Organize the world's information'",
+        "Know about Googleyness culture and psychological safety",
+        "Prepare questions about specific teams or products",
+        "Show genuine curiosity about technology and society"
+      ]
+    }
+  },
+  "Microsoft": {
+    "about": "Microsoft Corporation is one of the world's largest software companies, known for Windows, Office, Azure, and Xbox. Microsoft has a strong engineering culture with emphasis on growth mindset and collaboration.",
+    "founded": "1975",
+    "headquarters": "Redmond, Washington, USA",
+    "products": ["Windows", "Azure", "Microsoft 365", "Xbox", "LinkedIn", "GitHub", "Bing", "Visual Studio"],
+    "hiringFocus": "Microsoft values solid DSA fundamentals, OOP design, problem-solving clarity, and collaborative attitude. Growth mindset (Satya Nadella's philosophy) is central to culture fit.",
+    "interviewStyle": "Coding interviews with medium-difficulty DSA problems. Design rounds for senior roles. Strong emphasis on communication and explaining your thought process clearly.",
+    "tips": {
+      "coding": [
+        "Focus on LeetCode Medium difficulty problems",
+        "Master arrays, strings, trees, and graphs thoroughly",
+        "Write clean, readable code with good variable names",
+        "Test your code with edge cases during the interview"
+      ],
+      "behavioral": [
+        "Understand and demonstrate Microsoft's Growth Mindset",
+        "Prepare examples of learning from failures",
+        "Show collaboration and empathy in team scenarios",
+        "Use STAR format for all behavioral questions"
+      ],
+      "system_design": [
+        "Practice designing scalable systems like OneDrive or Teams",
+        "Know REST API design and microservices architecture",
+        "Understand Azure services at a high level",
+        "Focus on reliability, fault tolerance, and scalability"
+      ],
+      "hr": [
+        "Research Microsoft's mission: 'Empower every person and organization'",
+        "Show interest in Microsoft's cloud and AI direction",
+        "Ask about team culture, mentorship, and growth opportunities",
+        "Mention specific Microsoft products you use or admire"
+      ]
+    }
+  },
+  "Amazon": {
+    "about": "Amazon.com Inc. is a global e-commerce and cloud computing giant. Its cloud division AWS dominates the market. Amazon is known for its high bar hiring process built around 16 Leadership Principles.",
+    "founded": "1994",
+    "headquarters": "Seattle, Washington, USA",
+    "products": ["Amazon.com", "AWS", "Alexa", "Kindle", "Prime Video", "Fulfillment by Amazon", "Amazon Go"],
+    "hiringFocus": "Amazon uniquely combines technical ability with Leadership Principles alignment. Every interview round includes LP-based behavioral questions alongside DSA and system design.",
+    "interviewStyle": "Each interviewer 'owns' 1–2 Leadership Principles. Expect coding + behavioral in every round. The Bar Raiser is an independent interviewer who ensures hiring bar consistency.",
+    "tips": {
+      "coding": [
+        "Master the 14 core DSA patterns (sliding window, two pointers, BFS/DFS, etc.)",
+        "Practice coding under time pressure",
+        "Amazon loves graph and tree problems — prioritize these",
+        "Always discuss trade-offs in your approach"
+      ],
+      "behavioral": [
+        "Memorize all 16 Amazon Leadership Principles deeply",
+        "Prepare 2 STAR stories for each Leadership Principle",
+        "Quantify your impact with numbers and metrics",
+        "Show 'Ownership' — results you drove end-to-end"
+      ],
+      "system_design": [
+        "Study Amazon-scale systems: warehouse management, recommendation engine",
+        "Know AWS services: S3, EC2, DynamoDB, SQS, Lambda",
+        "Design for high availability and disaster recovery",
+        "Understand eventual consistency and distributed databases"
+      ],
+      "hr": [
+        "Research Amazon's customer-obsession philosophy",
+        "Prepare 'Why Amazon' around specific product areas",
+        "Know about the 'two-pizza team' culture",
+        "Ask about team's ownership and fast-paced decision making"
+      ]
+    }
+  },
+  "NVIDIA": {
+    "about": "NVIDIA Corporation is a pioneer in GPU design and parallel computing. Originally focused on gaming, NVIDIA now dominates AI/ML hardware with its CUDA platform and is central to the modern AI revolution.",
+    "founded": "1993",
+    "headquarters": "Santa Clara, California, USA",
+    "products": ["GeForce GPUs", "CUDA Platform", "NVIDIA DGX", "DRIVE (Autonomous Vehicles)", "Jetson", "RTX", "Omniverse"],
+    "hiringFocus": "NVIDIA seeks deep technical expertise in GPU architecture, parallel programming, C++, and computer science fundamentals. Domain knowledge in ML/graphics is a big plus.",
+    "interviewStyle": "Highly technical with multiple domain-specific rounds. Expect deep-dive C++ questions, parallel computing concepts, and algorithm design for performance-critical systems.",
+    "tips": {
+      "coding": [
+        "Master C++ deeply — RAII, templates, smart pointers, STL",
+        "Learn CUDA basics and GPU memory hierarchy",
+        "Practice performance optimization problems",
+        "Understand cache efficiency and memory access patterns"
+      ],
+      "behavioral": [
+        "Show passion for high-performance computing",
+        "Demonstrate experience with complex technical challenges",
+        "Share examples of optimizing code for speed/memory",
+        "Use STAR format with deep technical details"
+      ],
+      "system_design": [
+        "Study GPU pipeline and parallel computation models",
+        "Understand SIMD, thread blocks, and warp execution",
+        "Know the ML training pipeline end-to-end",
+        "Design systems for low-latency, high-throughput workloads"
+      ],
+      "hr": [
+        "Research Jensen Huang's vision for AI computing",
+        "Know NVIDIA's role in data centers and AI training",
+        "Show enthusiasm for the intersection of hardware and software",
+        "Ask about specific GPU architecture projects or CUDA research"
+      ]
+    }
+  },
+  "TCS": {
+    "about": "Tata Consultancy Services (TCS) is India's largest IT services and consulting company, serving clients globally across banking, retail, manufacturing, and government sectors.",
+    "founded": "1968",
+    "headquarters": "Mumbai, India",
+    "products": ["TCS iON", "Ignio (AI/ML platform)", "BANCS (Banking software)", "MasterCraft", "IT Outsourcing Services"],
+    "hiringFocus": "TCS primarily hires for aptitude, communication, and basic technical skills. For freshers, the TCS NQT score is the primary filter. Focus on aptitude and basic coding.",
+    "interviewStyle": "Straightforward technical interview with basic coding, OOP concepts, DBMS, and OS fundamentals. Followed by a friendly HR round focused on attitude and communication.",
+    "tips": {
+      "coding": [
+        "Practice basic array and string manipulation problems",
+        "Know sorting algorithms: bubble, insertion, merge, quick sort",
+        "Practice simple recursion problems",
+        "Revise basic data structures: stack, queue, linked list"
+      ],
+      "behavioral": [
+        "Show a positive attitude and willingness to learn",
+        "Be clear about your strengths and areas of growth",
+        "Prepare for 'Tell me about yourself' thoroughly",
+        "Show interest in TCS's diverse project domains"
+      ],
+      "system_design": [
+        "Not typically required for fresher roles",
+        "Know basic client-server architecture",
+        "Understand web application flow (browser to database)",
+        "Know basics of REST APIs"
+      ],
+      "hr": [
+        "Research TCS's major service areas and recent projects",
+        "Show flexibility for relocation and diverse project work",
+        "Emphasize your learning agility and adaptability",
+        "Ask about training programs like TCS iBegin"
+      ]
+    }
+  },
+  "Infosys": {
+    "about": "Infosys Limited is a global IT consulting and services company, known for digital transformation, cloud computing, and business process services across 50+ countries.",
+    "founded": "1981",
+    "headquarters": "Bengaluru, India",
+    "products": ["Infosys Cobalt (Cloud)", "Infosys Equinox", "Finacle (Banking)", "BPM Services", "Digital Transformation"],
+    "hiringFocus": "Infosys values learning agility, basic technical skills, and communication. For freshers, the HackWithInfy contest can lead to specialist roles with higher packages.",
+    "interviewStyle": "Two-part process: online test (aptitude + coding) followed by a technical and HR interview. The technical round tests OOP, DBMS, and basic programming.",
+    "tips": {
+      "coding": [
+        "Solve easy to medium difficulty coding problems",
+        "Focus on string manipulation and array problems",
+        "Know Java or Python basics very well",
+        "Practice writing clean and readable code"
+      ],
+      "behavioral": [
+        "Show enthusiasm for technology and continuous learning",
+        "Demonstrate good communication skills clearly",
+        "Be prepared to discuss your college projects in detail",
+        "Show teamwork examples from academics or internships"
+      ],
+      "system_design": [
+        "Basic web application architecture is sufficient",
+        "Understand how databases connect to applications",
+        "Know MVC design pattern basics",
+        "Understand what APIs are and how they work"
+      ],
+      "hr": [
+        "Know Infosys's values: client value, leadership, integrity",
+        "Prepare for 'Why Infosys' with specific reasoning",
+        "Mention your interest in their training programs",
+        "Show enthusiasm for global client exposure"
+      ]
+    }
+  },
+  "Accenture": {
+    "about": "Accenture plc is a global professional services company offering services in IT, consulting, digital, cloud, and security. It serves 91 of the Fortune 100 companies.",
+    "founded": "1989",
+    "headquarters": "Dublin, Ireland",
+    "products": ["Accenture Cloud", "myNav (Cloud Navigator)", "SynOps (AI Operations)", "Accenture Security", "Consulting Services"],
+    "hiringFocus": "Accenture values analytical aptitude, SQL knowledge, communication, and the ability to work with diverse clients. The coding section tests basic to intermediate problem-solving.",
+    "interviewStyle": "Online test covering aptitude, logical reasoning, verbal, and basic coding. Followed by a technical interview with SQL, OOP basics, and a communication assessment.",
+    "tips": {
+      "coding": [
+        "Practice medium-difficulty SQL queries thoroughly",
+        "Revise OOP concepts: classes, inheritance, polymorphism",
+        "Solve aptitude problems: ratios, percentages, time-work",
+        "Practice logical reasoning and pattern-based questions"
+      ],
+      "behavioral": [
+        "Show flexibility and interest in consulting client work",
+        "Demonstrate adaptability and cross-functional skills",
+        "Prepare examples of problem-solving in teams",
+        "Show interest in technology's role in business"
+      ],
+      "system_design": [
+        "Know basic database design with ER diagrams",
+        "Understand client-server and n-tier architectures",
+        "Know common software delivery models (Agile, Scrum)",
+        "Basic understanding of cloud platforms is a plus"
+      ],
+      "hr": [
+        "Research Accenture's core values: client, talent, integrity",
+        "Know about their digital and cloud service lines",
+        "Show interest in diverse industries they serve",
+        "Prepare questions about team culture and project diversity"
+      ]
+    }
+  },
+  "Deloitte": {
+    "about": "Deloitte is one of the Big Four accounting and consulting firms offering audit, consulting, financial advisory, tax, and risk advisory services globally.",
+    "founded": "1845",
+    "headquarters": "London, UK",
+    "products": ["Deloitte Analytics", "Deloitte AI Institute", "Digital Consulting", "Audit Services", "Tax Advisory"],
+    "hiringFocus": "Deloitte values analytical case-study thinking, SQL skills, structured problem solving, and professional communication. Technical roles also require OOP and basic coding.",
+    "interviewStyle": "Aptitude test followed by a group discussion and technical interview. For tech roles, expect SQL queries, data analysis questions, and OOP concepts.",
+    "tips": {
+      "coding": [
+        "Master complex SQL queries: JOINs, subqueries, window functions",
+        "Practice data analysis problems and pattern recognition",
+        "Revise OOP with real-world design scenarios",
+        "Practice case-study problem-solving frameworks"
+      ],
+      "behavioral": [
+        "Show structured analytical thinking in all answers",
+        "Demonstrate leadership examples from academics/work",
+        "Prepare for case study: break down problems logically",
+        "Show enthusiasm for client-facing consulting work"
+      ],
+      "system_design": [
+        "Know data warehousing concepts: OLAP vs OLTP",
+        "Understand ETL pipelines and data modeling",
+        "Basic knowledge of BI tools (Tableau, Power BI) helps",
+        "Know database normalization deeply"
+      ],
+      "hr": [
+        "Know Deloitte's values: integrity, outstanding value, commitment",
+        "Research the specific service line you are applying for",
+        "Prepare questions about career growth and mentorship",
+        "Show interest in Deloitte's sustainability initiatives"
+      ]
+    }
+  },
+  "Razorpay": {
+    "about": "Razorpay is India's leading fintech company providing payment gateway, banking, and financial services to over 8 million businesses. Known for engineering-first culture.",
+    "founded": "2014",
+    "headquarters": "Bengaluru, India",
+    "products": ["Payment Gateway", "Razorpay X (Neo-banking)", "Payroll", "Capital (Lending)", "Magic Checkout"],
+    "hiringFocus": "Razorpay looks for strong engineers who can build reliable, secure, and scalable payment systems. DSA + system design + payments domain knowledge is the winning combo.",
+    "interviewStyle": "Rigorous coding round followed by system design (focused on fintech systems) and a culture fit round emphasizing ownership and innovation.",
+    "tips": {
+      "coding": [
+        "Solve LeetCode Medium–Hard level problems consistently",
+        "Focus on concurrency, caching, and distributed system patterns",
+        "Practice designing APIs and writing modular code",
+        "Study idempotency, retries, and fault-tolerance patterns"
+      ],
+      "behavioral": [
+        "Show passion for fintech and solving payments problems",
+        "Demonstrate ownership of features end-to-end",
+        "Prepare examples of handling production incidents",
+        "Show a bias for action and speed of execution"
+      ],
+      "system_design": [
+        "Design payment gateway, wallet, and fraud detection systems",
+        "Understand PCI-DSS compliance and payment security",
+        "Study Kafka, Redis, and message queue architectures",
+        "Know how to handle race conditions in financial transactions"
+      ],
+      "hr": [
+        "Research Razorpay's product vision and recent funding",
+        "Show genuine interest in solving India's payment infrastructure",
+        "Know about UPI, payment rails, and banking APIs",
+        "Ask about engineering culture and on-call responsibilities"
+      ]
+    }
+  },
+  "L&T Technology Services": {
+    "about": "L&T Technology Services (LTTS) is a leading global engineering R&D services company, working in embedded systems, aerospace, automotive, industrial products, and telecom.",
+    "founded": "2016",
+    "headquarters": "Vadodara, India",
+    "products": ["Embedded Software", "Telecom Engineering", "Smart Manufacturing", "EV Technology", "IoT Solutions"],
+    "hiringFocus": "LTTS targets engineers with strong core CS fundamentals — C/C++, OS, Computer Networks, and Embedded Systems. Domain knowledge in ECE/ME subjects is a clear differentiator.",
+    "interviewStyle": "Written test with technical aptitude + core subject questions, followed by two technical interviews that deep-dive into C/C++, OS concepts, and domain-specific engineering.",
+    "tips": {
+      "coding": [
+        "Master C and C++ — pointers, memory management, OOP",
+        "Practice embedded-style coding: bit manipulation, low-level ops",
+        "Know data structures implemented in C (no STL dependency)",
+        "Study real-time programming concepts and RTOS basics"
+      ],
+      "behavioral": [
+        "Show interest in engineering products and hardware",
+        "Demonstrate project experience with microcontrollers or embedded systems",
+        "Show willingness to work in domain-specific long-term projects",
+        "Prepare examples of debugging and problem-solving in hardware/software"
+      ],
+      "system_design": [
+        "Know embedded systems architecture and hardware-software interfaces",
+        "Understand communication protocols: UART, SPI, I2C, CAN",
+        "Know OS internals: scheduling, memory, IPC mechanisms",
+        "Study network architecture and OSI model in depth"
+      ],
+      "hr": [
+        "Research LTTS's work in automotive EV and aerospace",
+        "Show passion for working on physical engineering products",
+        "Ask about domains like EV, aerospace, or smart manufacturing",
+        "Show openness to niche, deep technical engineering work"
+      ]
+    }
+  }
+}
